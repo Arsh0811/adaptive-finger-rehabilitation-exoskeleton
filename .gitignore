@@ -1,0 +1,10 @@
+# Local secrets and machine files
+credentials.h
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local training data and generated outputs
+data/
+models/
+results/
