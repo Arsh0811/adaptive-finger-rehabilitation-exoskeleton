@@ -4,6 +4,15 @@ This project combines ESP32 firmware for a finger rehabilitation exoskeleton wit
 
 The firmware controls the motor and sensors, provides Fixed, Feedback, Model, and Explore controller modes, applies safety stops, and uploads sessions to Firebase. The Python pipeline prepares recorded sessions and generates model headers that the ESP32 can use.
 
+## For judges: start here
+
+GitHub displays this README on the repository home page. To follow the project quickly:
+
+1. Start with `stroke-trainer-ui.ino` for the main ESP32 firmware that runs the device.
+2. Open `pai/pipeline.py` for the workflow that imports sessions, trains the movement model, and generates the firmware header.
+3. See `pai/trainer_eval.py` for the comparison of Fixed, Feedback, and Model controllers on held-out sessions.
+4. Use the file guide below to find the supporting modules and helper scripts.
+
 ## Project files
 
 ### ESP32 firmware and headers
